@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mental Math Practice Aloud — Support</title>
+  <meta name="description" content="Mental Math Practice Aloud is a voice-powered mental math trainer for iPhone: the app reads each problem aloud, you say the answer, and it checks it instantly. Times tables, arithmetic, percentages, lessons on mental math tricks and timed speed drills in 5 languages." />
+  <!-- Safari's App Store banner; also ties this page to the app's App Store ID -->
+  <meta name="apple-itunes-app" content="app-id=6808322331" />
+  <!-- Machine-readable app info: lets search engines and AI assistants confirm this is the app's official site -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Mental Math Practice Aloud",
+    "alternateName": "Mental Math",
+    "description": "Mental Math Practice Aloud is a voice-powered mental math trainer for iPhone: the app reads each problem aloud, you say the answer, and it checks it instantly. Times tables, arithmetic, percentages, lessons on mental math tricks and timed speed drills in English, Spanish, French, German and Russian.",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "iOS 17 or later (iPhone)",
+    "url": "https://tibelnora.github.io/mentalmath/",
+    "downloadUrl": "https://apps.apple.com/app/id6808322331",
+    "sameAs": [
+      "https://apps.apple.com/app/id6808322331"
+    ],
+    "image": "https://tibelnora.github.io/img/mentalmath.png",
+    "inLanguage": ["en", "es", "fr", "de", "ru"],
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD",
+      "description": "Free to download; optional Pro as a one-time purchase"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "tibelnora",
+      "url": "https://tibelnora.github.io/"
+    }
+  }
+  </script>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    /* The app's Rainbow background: soft pastel bands, dark navy text */
+    body {
+      background: linear-gradient(135deg, #ffc7c7 0%, #ffe6b8 20%, #fffabf 40%, #c7f5cc 60%, #c2e0ff 80%, #dbccff 100%);
+      background-attachment: fixed;
+      color: #212647;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 60px 24px;
+    }
+    .container { max-width: 640px; width: 100%; }
+    .header { text-align: center; margin-bottom: 56px; }
+    .app-icon {
+      width: 110px; height: 110px;
+      border-radius: 25px;
+      margin: 0 auto 20px;
+      display: block;
+      box-shadow: 0 10px 30px rgba(33,38,71,0.25);
+    }
+    h1 { font-size: 28px; font-weight: 800; margin-bottom: 8px; }
+    .subtitle { color: rgba(33,38,71,0.7); font-size: 16px; }
+    .section { margin-bottom: 40px; }
+    h2 { font-size: 13px; font-weight: 700; letter-spacing: 2px;
+         color: rgba(33,38,71,0.6); text-transform: uppercase; margin-bottom: 16px; }
+    .card {
+      background: rgba(255,255,255,0.6);
+      border: 1px solid rgba(255,255,255,0.85);
+      backdrop-filter: blur(6px);
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin-bottom: 10px;
+      box-shadow: 0 4px 14px rgba(33,38,71,0.06);
+    }
+    .support-text { font-size: 15px; color: rgba(33,38,71,0.8); line-height: 1.6; }
+    .support-text a { color: #2a3aa8; }
+    .intro { font-size: 17px; line-height: 1.65; color: rgba(33,38,71,0.9); text-align: center; }
+    .badge { text-align: center; margin-top: 20px; }
+    .badge img { height: 48px; }
+    .card ul { padding-left: 20px; }
+    .card li { font-size: 15px; color: rgba(33,38,71,0.85); line-height: 1.6; margin-bottom: 4px; }
+    .note { font-size: 14px; color: rgba(33,38,71,0.75); line-height: 1.6; margin-top: 14px; text-align: center; }
+    details.faq summary { cursor: pointer; list-style: none; font-size: 16px; font-weight: 600; display: flex; justify-content: space-between; gap: 12px; }
+    details.faq summary::-webkit-details-marker { display: none; }
+    details.faq summary::after { content: "+"; font-size: 22px; line-height: 1; color: rgba(33,38,71,0.6); flex: none; }
+    details.faq[open] summary::after { content: "−"; }
+    details.faq p { margin-top: 10px; }
+    .card h3 { font-size: 16px; font-weight: 600; margin-bottom: 6px; }
+    .card p { font-size: 15px; color: rgba(33,38,71,0.85); line-height: 1.6; }
+    .privacy-link {
+      color: rgba(33,38,71,0.75);
+      font-size: 14px;
+      text-decoration: none;
+      display: block;
+      text-align: center;
+      margin-top: 48px;
+    }
+    .privacy-link:hover { color: #212647; }
+    .privacy-link + .privacy-link { margin-top: 12px; }
+    footer { text-align: center; margin-top: 24px;
+             color: rgba(33,38,71,0.6); font-size: 13px; }
+    footer a { color: rgba(33,38,71,0.85); }
+    .qr { display: none; }
+    @media (hover: hover) and (pointer: fine) and (min-width: 800px) {
+      .qr { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 18px; }
+      .qr img { width: 112px; height: 112px; background: #fff; border-radius: 12px; padding: 6px; box-shadow: 0 6px 20px rgba(33,38,71,0.15); }
+      .qr span { font-size: 14px; line-height: 1.45; color: rgba(33,38,71,0.75); text-align: left; max-width: 150px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="header">
+      <a href="https://apps.apple.com/app/id6808322331"><img class="app-icon" src="../img/mentalmath.png" width="110" height="110" alt="Mental Math Practice Aloud app icon" /></a>
+      <h1>Mental Math Practice Aloud</h1>
+      <p class="subtitle">Times tables · Speed drills · Mental math tricks · Voice answers</p>
+    </div>
+
+    <div class="section">
+      <p class="intro">Mental Math Practice Aloud is a voice-powered mental math trainer. The app reads each problem aloud, you say your answer, and it checks it instantly — no keyboard, no tapping. Practice the kind of math you use every day: at the store, in class, at work or during exams.</p>
+      <div class="badge"><a href="https://apps.apple.com/app/id6808322331"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download Mental Math Practice Aloud on the App Store" /></a></div>
+      <div class="qr"><img src="qr.svg" width="112" height="112" alt="QR code: download on the App Store" /><span>On a computer? Scan with your iPhone camera to download</span></div>
+    </div>
+
+    <div class="section">
+      <h2>What it does</h2>
+      <div class="card">
+        <h3>🎤 Answer out loud</h3>
+        <ul>
+          <li>Each question is read aloud and shown on screen; say the answer and it's checked instantly</li>
+          <li>Understands spoken numbers even when the microphone mishears them, and asks "13 or 30?" instead of guessing</li>
+          <li>Prefer typing? Switch to the keypad at any time</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>➗ Practice everything</h3>
+        <ul>
+          <li>Addition, subtraction, multiplication and division</li>
+          <li>Times tables 2–12: one table or several at once, until every fact is right</li>
+          <li>Missing numbers, multi-step problems, percentages, algebra, speed and distance, number sequences and word problems</li>
+          <li>Easy, Medium and Hard levels, in speed rounds from 30 seconds to 5 minutes</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>💡 Learn to calculate faster</h3>
+        <ul>
+          <li>Short lessons on the strategies math teachers use: make a ten, round and adjust, count up, doubling, splitting numbers, ×5 and ×9 shortcuts, quick percentages</li>
+          <li>Worked examples step by step, then 10 problems to try each trick yourself</li>
+          <li>A short tip after every wrong answer, and a list of problems to practice again at the end</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>🏆 Stay motivated</h3>
+        <ul>
+          <li>High scores for every level and length, and best times for each times table</li>
+          <li>Optional daily reminder, skipped on days you've already practiced</li>
+          <li>Calm, bright or animated backgrounds</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>🌍 5 languages</h3>
+        <ul>
+          <li>Practice in English, Spanish, French, German or Russian — also a great way to practice numbers in a language you're learning</li>
+        </ul>
+      </div>
+      <p class="note">Free to download. Easy and Medium levels, voice answers, tips, all 5 languages, two lessons and one Hard round a day are included. Mental Math Pro, a one-time purchase, unlocks practice by topic and your own topic mixes, times tables practice, all lessons, unlimited Hard level, your last 20 sessions with a trend chart, and more voices and animated backgrounds.</p>
+    </div>
+
+    <div class="section">
+      <h2>Frequently Asked Questions</h2>
+
+      <details class="card faq">
+        <summary>The app doesn't hear my answers. What can I do?</summary>
+        <p>Check that the app may use the microphone and speech recognition: iPhone Settings → Mental Math → turn on Microphone and Speech Recognition. Speak clearly after the question has been read, and avoid loud background noise. You can always tap "Use keyboard" during practice to type the answer instead.</p>
+      </details>
+
+      <details class="card faq">
+        <summary>Can I answer by typing instead of speaking?</summary>
+        <p>Yes. During practice, tap "Use keyboard" to type your answer. To always type, open Settings (the gear on the start screen) and turn off Voice Input.</p>
+      </details>
+
+      <details class="card faq">
+        <summary>How do I change the language?</summary>
+        <p>Open Settings (the gear on the start screen) → Language. The app picks your iPhone's language the first time you open it, if it's one of the 5 supported languages.</p>
+      </details>
+
+      <details class="card faq">
+        <summary>How do I turn the daily reminder on or off?</summary>
+        <p>Open Settings → Daily Reminder, then choose the time. The reminder is skipped on days you've already practiced. If it doesn't appear, check iPhone Settings → Mental Math → Notifications.</p>
+      </details>
+
+      <details class="card faq">
+        <summary>How do I restore my Pro purchase?</summary>
+        <p>Open Settings (the gear on the start screen) and tap "Restore Purchase". Your purchase is restored automatically if you're signed in with the same Apple ID.</p>
+      </details>
+
+      <details class="card faq">
+        <summary>Is my voice recorded or uploaded?</summary>
+        <p>No. Your answers are recognized by Apple's speech recognition — on your iPhone whenever it supports it — and are never saved by the app. Your scores and practice history stay on your device. See the Privacy Policy below.</p>
+      </details>
+    </div>
+
+    <div class="section">
+      <h2>Support</h2>
+      <p class="support-text">For support or feedback, email <a href="mailto:tibelnora.spt@gmail.com?subject=Mental%20Math%20Support">tibelnora.spt@gmail.com</a>. <a href="https://apps.apple.com/app/id6808322331?action=write-review">Reviews on the App Store</a> are also welcome — we read every one and address feedback in future updates.</p>
+    </div>
+
+    <a class="privacy-link" href="/mentalmath/privacy.html">Privacy Policy</a>
+    <a class="privacy-link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (EULA)</a>
+
+    <footer>
+      <p style="margin-top:16px;">© 2026. All rights reserved.</p>
+      <p style="margin-top:8px;"><a href="/">Our Apps</a></p>
+    </footer>
+
+  </div>
+<script data-goatcounter="https://tibelnora.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
